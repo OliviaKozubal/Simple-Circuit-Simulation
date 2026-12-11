@@ -1,0 +1,20 @@
+{
+    "STARTING TIPS": {
+        "label": "",
+        "Commenting": "You can write comments anywhere in the code, there are two ways to do that:\n\n  - for single line comment start line with #\n\n - for multilines comment start and end comment with ***\n\nWARNING - any line written before start() wiil be treated as comment",
+        "Creating and naming circuit": "To start simulation of a circuit use function start(), circuit will be saved as 'temp'\n\nIf you want to set circuit name use start(name) - name will be treated as script, scheme and circuit name",
+        "Saving and loading a circuit": ""
+    },
+
+    "ADDING ELEMENTS": {
+        "label": "To add element to circuit use add_x(args), where x is a type of element and args are arguments specified for each element category. Element categories:\n- basic elements = Resistor, Capacitor, Inductor\n- Source - Voltage source , Current source",
+        "basic elements": "add_x(name, value, start=None, end=None), x = resistor, capacitor, inductor",
+
+        "additional nodes and visual": "adding these elements changes nothing in circuit simulation, but you can create additional nodes for better visual representation"
+    },
+
+    "CREATING SCHEME": {
+        "Change drawing direction": "To change direction in whihch scheme will be drawn use turn(direction) command\npossible directions = left, right, up, down"
+    },
+    "ANALYSIS COMMENTS": ""
+}

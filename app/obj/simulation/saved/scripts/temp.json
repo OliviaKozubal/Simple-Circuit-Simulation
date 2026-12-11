@@ -1,0 +1,1 @@
+{"data": "click help button to read about how to create a circuit\n\nstart()\nadd_vsource(Vin, 10, gnd)\nturn(right)\nadd_resistor(R1,  R_value())\nturn(down)\n\nadd_capacitor(C1,100)\nadd_line(out=Vin.in)"}

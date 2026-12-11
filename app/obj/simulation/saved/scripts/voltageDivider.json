@@ -1,0 +1,1 @@
+{"data": "start(voltageDivider)\nadd_vsource(Vin, 10, gnd)\nturn(right)\nadd_line()\nturn(down)\nadd_resistor(R1, 9000)\nadd_resistor(R2, 1000)\nturn(left)\nadd_line()\nadd_line(out=Vin.in)\n"}

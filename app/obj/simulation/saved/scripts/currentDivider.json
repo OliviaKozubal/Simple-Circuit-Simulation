@@ -1,0 +1,1 @@
+{"data": "click help button to read about how to create a circuit\n# nie zaimplementowane\nstart(currentDivider)\n#add current source\nadd_vsource(Vin, 1, gnd)\nturn(right)\nadd_line(a)\nadd_line()\nturn(down)\nadd_resistor(R1,  2000)\nturn(left)\nadd_line(b)\nadd_line(out=Vin.in)\nadd_resistor(R2, 1000, a.out, b.out)"}
